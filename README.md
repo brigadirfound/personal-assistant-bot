@@ -1,5 +1,7 @@
 # Личный ассистент в Telegram
 
+[![Tests](https://github.com/brigadirfound/personal-assistant-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/brigadirfound/personal-assistant-bot/actions/workflows/ci.yml)
+
 Бот для одного владельца: карточка дня, задачи и напоминания, дневник, фокус недели и разговор с помощником на LLM, который сам ведёт дела через инструменты.
 
 Пользуюсь им каждый день. В репозитории публичная версия: личные данные, адреса сервера и скрипт выкладки убраны, стартовые задачи и тексты /sos заменены примером.
